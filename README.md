@@ -36,8 +36,9 @@ An interactive, two-page Power BI dashboard designed to explore Myntra-themed e-
 
 ### Page 1 — Sales & Business Overview
 
-<!-- Upload your screenshot to Screenshots/ or replace the path below with its GitHub image URL. -->
-![Sales & Business Overview](Screenshots/Sales_Business_Overview.png)
+<img width="973" height="545" alt="ss1" src="https://github.com/user-attachments/assets/e3e2f938-4fa9-42bd-9d9e-9410b15f18c8" />
+
+
 
 **KPIs:** Total Revenue, Total Orders, Total Quantity, Total GMV and Average Order Value.
 
@@ -50,8 +51,9 @@ An interactive, two-page Power BI dashboard designed to explore Myntra-themed e-
 
 ### Page 2 — Product & Performance Analytics
 
-<!-- Upload your screenshot to Screenshots/ or replace the path below with its GitHub image URL. -->
-![Product & Performance Analytics](Screenshots/Product_Performance_Analytics.png)
+<img width="972" height="546" alt="ss2" src="https://github.com/user-attachments/assets/3c7ff6aa-cba8-459e-8121-c66491f60ece" />
+
+
 
 **KPIs:** Total Products, Total Brands, Total Stock, Average Rating, Return Rate and Delivery Success Rate.
 
@@ -64,7 +66,6 @@ An interactive, two-page Power BI dashboard designed to explore Myntra-themed e-
 
 ## 🎬 Project Demo Video
 
-<!-- Replace the URL below with your YouTube, Google Drive or other public video link. -->
 [▶️ Watch the Dashboard Walkthrough](YOUR_VIDEO_LINK_HERE)
 
 ## 🗂️ Dataset Overview
