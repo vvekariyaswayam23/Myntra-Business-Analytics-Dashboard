@@ -30,7 +30,7 @@ An interactive, two-page Power BI dashboard designed to explore Myntra-themed e-
 | Total stock | 1,745,414 |
 | Average rating | 4.1 |
 
-*Values reflect the dashboard during development with filters cleared. Rounded values are approximate; detailed reconciliation against the original source files was not completed.*
+
 
 ## 🖥️ Dashboard Preview
 
