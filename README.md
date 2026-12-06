@@ -6,7 +6,7 @@
 
 An interactive, two-page Power BI dashboard designed to explore Myntra-themed e-commerce sales, product performance, inventory, customer ratings and order fulfillment. The project transforms six CSV datasets into a structured analytical model with reusable DAX measures, interactive filters and a custom dark luxury interface inspired by Myntra's visual identity.
 
-> Independent portfolio project for educational purposes; not an official Myntra report.
+
 
 ## 🎯 Business Objectives
 
