@@ -101,7 +101,7 @@ flowchart LR
     S[Season_Table] -.->|Disconnected selector via DAX| M[Myntra_Measures]
 ```
 
-A dedicated date table supports chronological reporting. A separate measures table organizes reusable DAX calculations.
+
 
 ## 🧮 Key DAX Measures
 
@@ -133,7 +133,6 @@ Festive Revenue =
 CALCULATE([Total Revenue], Orders_Master[Is_Festive] = 1)
 ```
 
-Additional measures support brand counts, ratings, reviews, cancellation metrics and seasonal revenue.
 
 ## 💡 Key Business Insights
 
@@ -145,7 +144,6 @@ Based on the observed unfiltered dashboard during development:
 - **Payment preferences:** The five payment modes each accounted for approximately one-fifth of orders.
 - **Fulfillment:** Monthly average delivery duration generally hovered around 5–6 days in the displayed trend.
 
-These are descriptive observations from the project dataset, not verified claims about Myntra's actual business.
 
 ## 🎨 Dashboard Design & Interactivity
 
