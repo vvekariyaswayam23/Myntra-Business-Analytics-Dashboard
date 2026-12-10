@@ -66,7 +66,7 @@ An interactive, two-page Power BI dashboard designed to explore Myntra-themed e-
 
 ## 🎬 Project Demo Video
 
-[▶️ Watch the Dashboard Walkthrough](YOUR_VIDEO_LINK_HERE)
+https://1drv.ms/v/c/add06c1d01a88aae/IQAdE9Yo31RESYgraHDgF0m2AUlkw64lTrfyPFdf5snYE1o?e=D8SZHl
 
 ## 🗂️ Dataset Overview
 
